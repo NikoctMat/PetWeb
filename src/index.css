@@ -44,3 +44,20 @@
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 35s linear infinite;
+}
+
+.group:hover .marquee-track {
+  animation-play-state: paused;
+}

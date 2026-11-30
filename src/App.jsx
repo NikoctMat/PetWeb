@@ -3,10 +3,11 @@ import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { HeroSection } from './components/hero/HeroSection';
 import { TrustSection } from './components/sections/TrustSection';
+import { TrustBanner } from './components/sections/TrustBanner';
 import { ServicesSection } from './components/sections/ServicesSection';
 import { AboutSection } from './components/sections/AboutSection';
 import { VetSection } from './components/sections/VetSection';
-import { TestimonialsSection } from './components/sections/TestimonialsSection';
+import { ReviewsMarquee } from './components/sections/ReviewsMarquee';
 import { JournalSection } from './components/sections/JournalSection';
 import { AppointmentCTA } from './components/sections/AppointmentCTA';
 import { BookingModal } from './components/booking/BookingModal';
@@ -45,10 +46,11 @@ export default function App() {
       <main>
         <HeroSection onBookClick={() => openBooking()} />
         <TrustSection />
+        <TrustBanner />
         <ServicesSection onBookService={(serviceName) => openBooking(serviceName)} />
         <AboutSection />
         <VetSection />
-        <TestimonialsSection />
+        <ReviewsMarquee />
         <JournalSection />
         <AppointmentCTA onBookClick={() => openBooking()} />
       </main>
