@@ -46,12 +46,12 @@ export default function App() {
       <main>
         <HeroSection onBookClick={() => openBooking()} />
         <TrustSection />
-        <TrustBanner />
         <ServicesSection onBookService={(serviceName) => openBooking(serviceName)} />
         <AboutSection />
         <VetSection />
         <ReviewsMarquee />
         <JournalSection />
+        <TrustBanner />
         <AppointmentCTA onBookClick={() => openBooking()} />
       </main>
 
